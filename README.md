@@ -4,6 +4,8 @@ Free, open-source tools for content creators and freelancers. No account, no tra
 
 **Use it now: [creator-toolkit-pearl.vercel.app](https://creator-toolkit-pearl.vercel.app)**
 
+Made by [Framatic Social](https://framatic-social.vercel.app/), a creative studio in Ranchi.
+
 | Tool | What it does |
 | --- | --- |
 | Reel pricing calculator | Prices a brand reel from your views, hours, ad usage rights, exclusivity and rush fees, and shows the lowest price to accept |
@@ -42,7 +44,7 @@ Without Node, run `python scripts/serve.py --tests` and open http://localhost:41
 
 Vercel's free Hobby plan is for personal, non-commercial use. Check its terms if you add ads, paid features or client work. The site is plain files in `public/`, so any static host works.
 
-If you fork it, change the repository address in `public/assets/config.js`. The footer links to it.
+If you fork it, change the repository address and credit in `public/assets/config.js`. The footer shows both.
 
 ## How it is organised
 

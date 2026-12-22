@@ -1,6 +1,6 @@
 // Shared interface pieces: elements, storage, page shell, forms and slips.
 import { CURRENCIES } from "./calc.js";
-import { REPO_URL, TOOLS } from "./config.js";
+import { MADE_BY, REPO_URL, TOOLS } from "./config.js";
 
 export const $ = (selector, root = document) => root.querySelector(selector);
 
@@ -61,7 +61,10 @@ export function shell() {
   );
   $("#site-footer").append(
     h("p", {}, "Free and open source. Everything you type stays in this browser: there is no account, no tracking and no server."),
-    REPO_URL && h("p", {}, h("a", { href: REPO_URL }, "Source on GitHub")),
+    h("p", {},
+      MADE_BY && ["A free toolkit by ", h("a", { href: MADE_BY.url }, MADE_BY.name)],
+      MADE_BY && REPO_URL && ". ",
+      REPO_URL && h("a", { href: REPO_URL }, "Source on GitHub")),
   );
   const current = $("nav [aria-current]");
   if (current) current.parentElement.scrollLeft = current.offsetLeft - 16;
