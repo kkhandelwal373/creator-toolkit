@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Freelance Quotation Generator: free PDF quotes</title>
+  <meta name="description" content="Make a clear freelance quotation with items, tax, advance and terms, save it as a PDF and turn it into an invoice. Free, no sign-up.">
+  <meta property="og:title" content="Freelance Quotation Generator: free PDF quotes">
+  <meta property="og:description" content="Make a clear freelance quotation with items, tax, advance and terms, save it as a PDF and turn it into an invoice. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="tool.js"></script>
+</head>
+<body data-root="../" data-tool="quotation">
+  <header id="site-header"></header>
+  <main>
+    <div class="intro">
+      <h1>Freelance quotation generator</h1>
+      <p>Fill in the details, save the quotation as a PDF, and turn it into an invoice when the client says yes.</p>
+    </div>
+    <div class="tool document">
+      <form id="form"></form>
+      <div class="result">
+        <article id="paper" class="paper sheet" aria-label="Preview"></article>
+        <div class="actions no-print">
+          <button type="button" id="print">Print or save PDF</button>
+          <button type="button" id="to-invoice" class="secondary">Turn into invoice</button>
+          <button type="button" id="save" class="secondary">Save copy</button>
+          <button type="button" id="open" class="secondary">Open copy</button>
+          <button type="button" id="new" class="secondary">New</button>
+        </div>
+      </div>
+    </div>
+    <section class="explain">
+      <h2>Saving your work</h2>
+      <p>The quotation you are working on is kept in this browser. To keep more than one, or to move to another device, use "Save copy" and open the file again later.</p>
+      <p>To get a PDF, choose "Save as PDF" in the print window. Turn off "Headers and footers" there for a clean page.</p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript>These tools run in your browser and need JavaScript.</noscript>
+</body>
+</html>

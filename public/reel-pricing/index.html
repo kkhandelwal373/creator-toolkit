@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Reel Pricing Calculator: what to charge for a brand reel</title>
+  <meta name="description" content="Work out what to charge a brand for an Instagram reel from your views, hours, ad usage rights and exclusivity. Free, no sign-up.">
+  <meta property="og:title" content="Reel Pricing Calculator: what to charge for a brand reel">
+  <meta property="og:description" content="Work out what to charge a brand for an Instagram reel from your views, hours, ad usage rights and exclusivity. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="tool.js"></script>
+</head>
+<body data-root="../" data-tool="reel-pricing">
+  <header id="site-header"></header>
+  <main>
+    <div class="intro">
+      <h1>Reel pricing calculator</h1>
+      <p>Work out what to charge a brand, and the lowest price you should accept.</p>
+    </div>
+    <div class="tool">
+      <form id="form"></form>
+      <div class="result">
+        <section id="slip" class="paper slip" aria-label="Result"></section>
+        <dl class="pair">
+          <div><dt>Open with</dt><dd id="opening"></dd></div>
+          <div><dt>Don't go below</dt><dd id="floor"></dd></div>
+        </dl>
+        <div class="actions">
+          <button type="button" id="quote">Add to quotation</button>
+          <button type="button" id="copy" class="secondary">Copy breakdown</button>
+          <button type="button" id="reset" class="secondary">Reset</button>
+        </div>
+      </div>
+    </div>
+    <section class="explain">
+      <h2>How the price is worked out</h2>
+      <p>The base price is what your audience is worth (average views ÷ 1,000 × your rate) plus what the reel costs you to make (hours × your hourly rate, plus expenses). Follower count is left out because brands pay for views.</p>
+      <p>Ad usage, exclusivity and rush fees are percentages of the base price. "Don't go below" is your production cost, or your minimum fee if that is higher. Under your production cost, you are paying to do the job.</p>
+      <p>The rates filled in are starting examples, not market data. Adjust them to what brands in your niche have actually paid you.</p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript>These tools run in your browser and need JavaScript.</noscript>
+</body>
+</html>

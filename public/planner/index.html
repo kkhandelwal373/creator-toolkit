@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social Media Content Planner: free monthly calendar</title>
+  <meta name="description" content="Plan reels, shorts and posts on a monthly calendar, track each one from idea to posted, and export to your calendar or a spreadsheet. Free, no sign-up.">
+  <meta property="og:title" content="Social Media Content Planner: free monthly calendar">
+  <meta property="og:description" content="Plan reels, shorts and posts on a monthly calendar, track each one from idea to posted, and export to your calendar or a spreadsheet. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="tool.js"></script>
+</head>
+<body data-root="../" data-tool="planner">
+  <header id="site-header"></header>
+  <main>
+    <div class="intro">
+      <h1>Social media content planner</h1>
+      <p>Plan the month and track each post from idea to posted.</p>
+    </div>
+    <div class="bar">
+      <button type="button" class="secondary" id="prev" aria-label="Previous month">←</button>
+      <button type="button" class="secondary" id="next" aria-label="Next month">→</button>
+      <h2 id="month" aria-live="polite"></h2>
+      <button type="button" class="secondary" id="today">Today</button>
+      <select id="filter-platform" class="push" aria-label="Filter by platform"><option value="">All platforms</option></select>
+      <select id="filter-status" aria-label="Filter by status"><option value="">All stages</option></select>
+      <button type="button" id="add">Add post</button>
+    </div>
+    <p id="summary"></p>
+    <div id="grid"></div>
+    <div class="actions exports">
+      <button type="button" class="secondary" id="ics">Download for calendar</button>
+      <button type="button" class="secondary" id="csv">Download for spreadsheet</button>
+      <button type="button" class="secondary" id="save">Save copy</button>
+      <button type="button" class="secondary" id="open">Open copy</button>
+    </div>
+    <section class="explain">
+      <h2>Good to know</h2>
+      <p>Drag a post to another day to move it, or open it and change the date. The planner does not publish for you. The calendar file works with Google Calendar, Apple Calendar and Outlook, so you can get a reminder when it is time to post.</p>
+      <p>Your plan is kept in this browser. Use "Save copy" to back it up or move it to another device.</p>
+    </section>
+    <dialog id="editor" aria-labelledby="editor-title">
+      <form id="post-form">
+        <h2 id="editor-title">Add post</h2>
+        <div class="fields">
+          <div class="field wide"><label for="p-title">Title</label><input id="p-title" name="title" required maxlength="120" autocomplete="off"></div>
+          <div class="field"><label for="p-date">Date</label><input id="p-date" name="date" type="date" required></div>
+          <div class="field"><label for="p-time">Time</label><input id="p-time" name="time" type="time"></div>
+          <div class="field"><label for="p-platform">Platform</label><select id="p-platform" name="platform"></select></div>
+          <div class="field"><label for="p-format">Format</label><select id="p-format" name="format"></select></div>
+          <div class="field"><label for="p-status">Stage</label><select id="p-status" name="status"></select></div>
+          <div class="field wide"><label for="p-caption">Caption</label><textarea id="p-caption" name="caption" rows="5"></textarea></div>
+          <div class="field wide"><label for="p-hashtags">Hashtags</label><input id="p-hashtags" name="hashtags" autocomplete="off"><p class="hint" id="count"></p></div>
+        </div>
+        <div class="actions">
+          <button type="submit">Save post</button>
+          <button type="button" class="secondary" id="cancel">Cancel</button>
+          <button type="button" class="secondary" id="copy-caption">Copy caption</button>
+          <button type="button" class="secondary push" id="duplicate">Duplicate</button>
+          <button type="button" class="secondary" id="delete">Delete</button>
+        </div>
+      </form>
+    </dialog>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript>These tools run in your browser and need JavaScript.</noscript>
+</body>
+</html>

@@ -1,0 +1,8 @@
+.vercel/
+.claude/
+node_modules/
+__pycache__/
+.DS_Store
+
+# Launch drafts are kept on this computer only
+docs/launch-posts.md

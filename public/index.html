@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Creator Toolkit: free tools for creators and freelancers</title>
+  <meta name="description" content="Free, open-source tools to price reels, budget shoots, send quotations and invoices, check engagement and plan content. No sign-up.">
+  <meta property="og:title" content="Creator Toolkit: free tools for creators and freelancers">
+  <meta property="og:description" content="Free, open-source tools to price reels, budget shoots, send quotations and invoices, check engagement and plan content. No sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="assets/home.js"></script>
+</head>
+<body data-root="./" data-tool="">
+  <header id="site-header"></header>
+  <main>
+    <section class="lead">
+      <div class="lead-text">
+        <h1>Know your price before the brand asks.</h1>
+        <p>Six free tools for creators and freelancers to price work, send quotations and invoices, and plan content. No sign-up.</p>
+        <form id="quick">
+          <label>Average reel views<input name="views" inputmode="numeric" value="10000" autocomplete="off"></label>
+          <label>Hours to make one<input name="hours" inputmode="decimal" value="5" autocomplete="off"></label>
+        </form>
+      </div>
+      <section class="paper slip" aria-label="Quick reel price">
+        <h2>One brand reel</h2>
+        <dl class="lines">
+          <div><dt>Audience<small id="q-views"></small></dt><dd id="q-audience"></dd></div>
+          <div><dt>Production<small id="q-hours"></small></dt><dd id="q-production"></dd></div>
+        </dl>
+        <p class="total"><span>Charge</span><strong><mark id="q-total"></mark></strong></p>
+        <p class="note" id="q-basis"></p>
+        <a class="button" href="reel-pricing/">Set your own rates</a>
+      </section>
+    </section>
+
+    <section class="stage">
+      <h2>Work out your price</h2>
+      <ul>
+        <li><a href="reel-pricing/"><strong>Reel pricing calculator</strong><span>Price a brand reel, with ad usage, exclusivity and rush fees.</span></a></li>
+        <li><a href="production-cost/"><strong>Video production cost</strong><span>Budget crew, gear and editing, then add your margin.</span></a></li>
+        <li><a href="engagement-rate/"><strong>Engagement rate</strong><span>Get the number brands ask for and compare it with accounts your size.</span></a></li>
+      </ul>
+    </section>
+    <section class="stage">
+      <h2>Send the paperwork</h2>
+      <ul>
+        <li><a href="quotation/"><strong>Quotation generator</strong><span>Send a clear PDF quote with advance, revisions and terms.</span></a></li>
+        <li><a href="invoice/"><strong>Invoice generator</strong><span>Bill with GST, VAT or no tax, and see what arrives after TDS.</span></a></li>
+      </ul>
+    </section>
+    <section class="stage">
+      <h2>Plan the posts</h2>
+      <ul>
+        <li><a href="planner/"><strong>Content planner</strong><span>Lay out the month and track each post from idea to posted.</span></a></li>
+      </ul>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript>These tools run in your browser and need JavaScript.</noscript>
+</body>
+</html>

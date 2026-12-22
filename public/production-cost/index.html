@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Video Production Cost Calculator: budget a shoot</title>
+  <meta name="description" content="Add up crew, gear, location and editing, then set contingency and profit margin to get a price per video. Free, no sign-up.">
+  <meta property="og:title" content="Video Production Cost Calculator: budget a shoot">
+  <meta property="og:description" content="Add up crew, gear, location and editing, then set contingency and profit margin to get a price per video. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="tool.js"></script>
+</head>
+<body data-root="../" data-tool="production-cost">
+  <header id="site-header"></header>
+  <main>
+    <div class="intro">
+      <h1>Video production cost calculator</h1>
+      <p>Add up a shoot and get a price that covers overruns and leaves you a profit.</p>
+    </div>
+    <div class="tool wide-form">
+      <form id="form"></form>
+      <div class="result">
+        <section id="slip" class="paper slip" aria-label="Result"></section>
+        <dl class="pair">
+          <div><dt>Per video</dt><dd id="each"></dd></div>
+          <div><dt>Per finished minute</dt><dd id="minute"></dd></div>
+        </dl>
+        <div class="actions">
+          <button type="button" id="quote">Add to quotation</button>
+          <button type="button" id="copy" class="secondary">Copy budget</button>
+          <button type="button" id="reset" class="secondary">Reset</button>
+        </div>
+      </div>
+    </div>
+    <section class="explain">
+      <h2>Margin is not markup</h2>
+      <p>A 25% margin means a quarter of the final price is profit, so a cost of 7,500 becomes a price of 10,000. Adding 25% to the cost gives 9,375, and only a fifth of that is profit.</p>
+      <p>When you add this to a quotation, the client sees one price. Your costs and margin stay here.</p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript>These tools run in your browser and need JavaScript.</noscript>
+</body>
+</html>

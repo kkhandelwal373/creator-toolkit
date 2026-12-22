@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Client Invoice Generator: free GST-ready PDF invoices</title>
+  <meta name="description" content="Make a client invoice with GST, VAT or no tax, payment details and TDS estimate, and save it as a PDF. Free, no sign-up.">
+  <meta property="og:title" content="Client Invoice Generator: free GST-ready PDF invoices">
+  <meta property="og:description" content="Make a client invoice with GST, VAT or no tax, payment details and TDS estimate, and save it as a PDF. Free, no sign-up.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script type="module" src="tool.js"></script>
+</head>
+<body data-root="../" data-tool="invoice">
+  <header id="site-header"></header>
+  <main>
+    <div class="intro">
+      <h1>Client invoice generator</h1>
+      <p>Make an invoice with GST, another tax or none, and save it as a PDF.</p>
+    </div>
+    <div class="tool document">
+      <form id="form"></form>
+      <div class="result">
+        <div id="checks" class="no-print"></div>
+        <p id="expected" class="no-print"></p>
+        <article id="paper" class="paper sheet" aria-label="Preview"></article>
+        <div class="actions no-print">
+          <button type="button" id="print">Print or save PDF</button>
+          <button type="button" id="save" class="secondary">Save copy</button>
+          <button type="button" id="open" class="secondary">Open copy</button>
+          <button type="button" id="new" class="secondary">New</button>
+        </div>
+      </div>
+    </div>
+    <section class="explain">
+      <h2>About GST invoices</h2>
+      <p>With a GST option selected, the list above the invoice checks for the details a tax invoice usually needs, such as GSTIN, SAC code and place of supply. It cannot tell whether you should charge GST or which rate applies, and it does not create e-invoices (IRN). Check with an accountant if you are unsure.</p>
+      <p>Your bank details and invoices are kept in this browser and are not sent anywhere. On a shared computer, clear the site data when you finish.</p>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <noscript>These tools run in your browser and need JavaScript.</noscript>
+</body>
+</html>

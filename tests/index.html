@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Creator Toolkit tests</title>
+<h1 id="summary">Running</h1>
+<ul id="results"></ul>
+<script type="module">
+  import { cases } from "./cases.js";
+  let failed = 0;
+  for (const [name, run] of Object.entries(cases)) {
+    let outcome = "ok";
+    try { run(); } catch (error) { failed++; outcome = "FAILED: " + error.message; }
+    const row = document.createElement("li");
+    row.textContent = `${name}: ${outcome}`;
+    document.getElementById("results").append(row);
+  }
+  document.getElementById("summary").textContent = `${Object.keys(cases).length - failed} passed, ${failed} failed`;
+</script>
+</html>
