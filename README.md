@@ -2,6 +2,8 @@
 
 Free, open-source tools for content creators and freelancers. No account, no tracking, no server: everything you type stays in your browser.
 
+**Use it now: [creator-toolkit-pearl.vercel.app](https://creator-toolkit-pearl.vercel.app)**
+
 | Tool | What it does |
 | --- | --- |
 | Reel pricing calculator | Prices a brand reel from your views, hours, ad usage rights, exclusivity and rush fees, and shows the lowest price to accept |
